@@ -6,7 +6,7 @@ void main() {
   }
   else if(marks>70)
   {
-    print("Very Good");git remote set-url origin https://github.com
+    print("Very Good");
 
   }
   else if(marks>60)
